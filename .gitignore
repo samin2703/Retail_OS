@@ -1,0 +1,8 @@
+# Ignore dataset folder
+dataset/
+
+# Ignore runs folder
+runs/
+
+# Ignore all PyTorch model files
+*.pt
